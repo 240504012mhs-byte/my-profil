@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASAA — Siti Tuhfatul Asfia | Cute Banner Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['"Fredoka"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        argylePink: '#FADCE6',
+                        argyleLight: '#FFF7FA',
+                        strawberry: '#E93B52',
+                        strawberryDeep: '#C9263D',
+                        ink: '#2A1E24',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FFF8FA;
+            background-image:
+                radial-gradient(rgba(233, 59, 82, 0.08) 1.5px, transparent 0),
+                radial-gradient(rgba(247, 154, 181, 0.14) 2px, transparent 0);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+            color: #2A1E24;
+        }
+
+        /* Pola Diamond Argyle ala Banner Slogan */
+        .argyle-banner {
+            background-color: #FFF7FA;
+            background-image:
+                linear-gradient(45deg, rgba(249, 194, 212, 0.55) 25%, transparent 25%),
+                linear-gradient(-45deg, rgba(249, 194, 212, 0.55) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, rgba(249, 194, 212, 0.55) 75%),
+                linear-gradient(-45deg, transparent 75%, rgba(249, 194, 212, 0.55) 75%);
+            background-size: 44px 44px;
+            background-position: 0 0, 0 22px, 22px -22px, -22px 0;
+            box-shadow: 0 10px 26px rgba(233, 59, 82, 0.14);
+        }
+
+        /* Teks Tebal Merah dengan Bingkai Putih ala Slogan K-Pop */
+        .slogan-title {
+            color: #E93B52;
+            -webkit-text-stroke: 6px #FFFFFF;
+            paint-order: stroke fill;
+            text-shadow: 0 4px 10px rgba(201, 38, 61, 0.18);
+        }
+
+        @media (max-width: 640px) {
+            .slogan-title {
+                -webkit-text-stroke: 4px #FFFFFF;
+            }
+        }
+
+        .slogan-badge {
+            color: #E93B52;
+            -webkit-text-stroke: 3px #FFFFFF;
+            paint-order: stroke fill;
+        }
+
+        .banner-card {
+            background: #FFFFFF;
+            border: 2px solid rgba(233, 59, 82, 0.25);
+            box-shadow: 0 8px 22px rgba(233, 59, 82, 0.08);
+        }
+    </style>
+</head>
+<body class="antialiased relative overflow-x-hidden selection:bg-strawberry selection:text-white">
+
+    <!-- Navigasi Atas Bergaya Mini Banner -->
+    <header class="max-w-5xl mx-auto px-4 pt-5 pb-2">
+        <div class="banner-card rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#" class="font-display text-xl sm:text-2xl font-bold text-strawberry tracking-wide">
+                ♥ ASAA BANNER
+            </a>
+            <nav class="flex flex-wrap items-center gap-2 sm:gap-4 text-xs sm:text-sm font-bold text-ink">
+                <a href="#profil" class="hover:text-strawberry transition">Profil</a>
+                <a href="#keahlian" class="hover:text-strawberry transition">Keahlian</a>
+                <a href="#aktivitas" class="hover:text-strawberry transition">Aktivitas</a>
+                <a href="#pendidikan" class="hover:text-strawberry transition">Pendidikan</a>
+                <a href="#hobi" class="hover:text-strawberry transition">Hobi &amp; K-Pop</a>
+                <a href="#kontak" class="bg-strawberry text-white px-3 py-1 rounded-full hover:bg-strawberryDeep transition">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-6 space-y-10">
+
+        <!-- BANNER UTAMA ATAS (ALA SLOGAN BANNER PERTAMA) -->
+        <section id="profil" class="argyle-banner rounded-3xl border-2 border-strawberry/25 p-5 sm:p-8 relative overflow-hidden">
+            <!-- Label Pojok Atas ala SEOK / JIN -->
+            <div class="flex items-center justify-between text-xs sm:text-sm font-extrabold tracking-widest uppercase text-strawberry mb-2">
+                <span>SITI TUHFATUL</span>
+                <span>ASFIA</span>
+            </div>
+
+            <!-- Baris Slogan Utama: ASAA • KEWIRAUSAHAAN -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div class="lg:col-span-3 text-center lg:text-left">
+                    <span class="font-display text-4xl sm:text-5xl font-bold slogan-badge block">ASAA</span>
+                    <span class="text-[11px] font-extrabold tracking-widest uppercase text-strawberry/80">LOMBOK TIMUR, NTB</span>
+                </div>
+
+                <!-- Foto Profil di Tengah ala Banner -->
+                <div class="lg:col-span-6 flex flex-col items-center">
+                    <div class="relative w-44 h-44 sm:w-52 sm:h-52 rounded-3xl overflow-hidden border-4 border-white shadow-xl bg-argylePink">
+                        <img src="WhatsApp Image 2026-12-12 at 20.01.10.jpeg" alt="Siti Tuhfatul Asfia (Asaa)" class="w-full h-full object-cover">
+                    </div>
+                    <h1 class="font-display text-4xl sm:text-6xl font-bold slogan-title mt-3 text-center leading-none">
+                        Siti Tuhfatul Asfia
+                    </h1>
+                </div>
+
+                <div class="lg:col-span-3 text-center lg:text-right">
+                    <span class="font-display text-4xl sm:text-5xl font-bold slogan-badge block">SEM 5</span>
+                    <span class="text-[11px] font-extrabold tracking-widest uppercase text-strawberry/80">UIN MATARAM</span>
+                </div>
+            </div>
+
+            <!-- Label Pojok Bawah ala SUPER / CUTE -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-extrabold tracking-widest uppercase text-strawberry mt-4 pt-3 border-t border-strawberry/15">
+                <span>KEWIRAUSAHAAN • FEBI</span>
+                <span>SEPIT, 14 MARET 2006</span>
+            </div>
+
+            <!-- Ringkasan Profil & Tombol Sosial Media -->
+            <div class="mt-6 bg-white/90 rounded-2xl p-5 sm:p-6 border border-strawberry/20 text-center">
+                <p class="text-sm sm:text-base text-ink leading-relaxed max-w-3xl mx-auto">
+                    Halo! Nama lengkapku <strong>Siti Tuhfatul Asfia</strong>, bisa dipanggil <strong>Asaa</strong>. Aku berasal dari <strong>Lombok Timur, Nusa Tenggara Barat</strong>, lahir di <strong>Sepit, 14 Maret 2006</strong>, dan sekarang sedang menempuh kuliah <strong>Semester 5 Jurusan Kewirausahaan, Fakultas Ekonomi dan Bisnis Islam, Universitas Islam Negeri Mataram</strong>.
+                </p>
+
+                <div class="mt-5 flex flex-wrap justify-center gap-3">
+                    <a href="https://wa.me/6281927838529" target="_blank" class="bg-strawberry hover:bg-strawberryDeep text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2 shadow-sm">
+                        <i class="fab fa-whatsapp text-base"></i> WA: 081927838529
+                    </a>
+                    <a href="https://instagram.com/aasfia_" target="_blank" class="bg-white hover:bg-argyleLight text-strawberry border-2 border-strawberry px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                        <i class="fab fa-instagram text-base"></i> @aasfia_
+                    </a>
+                    <a href="https://tiktok.com/@asaainhere" target="_blank" class="bg-white hover:bg-argyleLight text-ink border-2 border-strawberry/40 hover:border-strawberry px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                        <i class="fab fa-tiktok text-base"></i> @asaainhere
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BANNER KEDUA: KEAHLIAN & AKTIVITAS (ALA COLLAGE BANNER BAWAH) -->
+        <section id="keahlian" class="argyle-banner rounded-3xl border-2 border-strawberry/25 p-5 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                <h2 class="font-display text-2xl sm:text-4xl font-bold slogan-badge">
+                    ♥ KEAHLIAN &amp; BAKAT ASAA
+                </h2>
+                <span class="bg-white text-strawberry border border-strawberry/30 text-xs font-extrabold px-3 py-1 rounded-full">
+                    ✿ CREATIVE &amp; CUTE
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="banner-card rounded-2xl p-5">
+                    <div class="text-2xl mb-2">🧵</div>
+                    <h3 class="font-display text-lg font-bold text-strawberry">Menjahit Baju Sendiri</h3>
+                    <p class="text-xs sm:text-sm text-ink/80 mt-1 leading-relaxed">
+                        Bisa menjahit baju sendiri sesuai kreasi dan model yang aku mau.
+                    </p>
+                </div>
+
+                <div class="banner-card rounded-2xl p-5">
+                    <div class="text-2xl mb-2">🎁</div>
+                    <h3 class="font-display text-lg font-bold text-strawberry">Membuat Merchandise</h3>
+                    <p class="text-xs sm:text-sm text-ink/80 mt-1 leading-relaxed">
+                        Suka bikin berbagai <em>merchandise</em> unik yang nyambung sama dunia kewirausahaan.
+                    </p>
+                </div>
+
+                <div class="banner-card rounded-2xl p-5">
+                    <div class="text-2xl mb-2">🍳</div>
+                    <h3 class="font-display text-lg font-bold text-strawberry">Memasak</h3>
+                    <p class="text-xs sm:text-sm text-ink/80 mt-1 leading-relaxed">
+                        Senang memasak dan menyiapkan aneka makanan favorit.
+                    </p>
+                </div>
+
+                <div class="banner-card rounded-2xl p-5">
+                    <div class="text-2xl mb-2">🎤</div>
+                    <h3 class="font-display text-lg font-bold text-strawberry">Menyanyi</h3>
+                    <p class="text-xs sm:text-sm text-ink/80 mt-1 leading-relaxed">
+                        Menyanyi juga tergantung <em>mood</em> kalau suaraku lagi bagus! ♪
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AKTIVITAS ORGANISASI & KERJA -->
+        <section id="aktivitas" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="banner-card rounded-3xl p-6">
+                <span class="inline-block bg-argylePink text-strawberry text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+                    ♥ HMPS • MINAT &amp; BAKAT
+                </span>
+                <h2 class="font-display text-2xl font-bold text-ink">Aktif di HMPS</h2>
+                <p class="text-sm text-ink/80 mt-2 leading-relaxed">
+                    Aktif di Himpunan Mahasiswa Program Studi (HMPS) Kewirausahaan FEBI UIN Mataram pada bagian <strong>Divisi Minat dan Bakat</strong>.
+                </p>
+            </div>
+
+            <div class="banner-card rounded-3xl p-6">
+                <span class="inline-block bg-argylePink text-strawberry text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+                    ✿ FEBI SPACE
+                </span>
+                <h2 class="font-display text-2xl font-bold text-ink">Waiters di FEBI Space</h2>
+                <p class="text-sm text-ink/80 mt-2 leading-relaxed">
+                    Sedang bekerja sebagai <strong>waiters di FEBI Space</strong> sambil menjalani perkuliahan semester 5 dan kegiatan organisasi.
+                </p>
+            </div>
+        </section>
+
+        <!-- HOBI & K-POP -->
+        <section id="hobi" class="argyle-banner rounded-3xl border-2 border-strawberry/25 p-5 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                <h2 class="font-display text-2xl sm:text-4xl font-bold slogan-badge">
+                    HOBI &amp; K-POP ♥
+                </h2>
+                <span class="text-xs font-extrabold tracking-widest uppercase text-strawberry">
+                    MY DAILY FAVORITES
+                </span>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 text-center">
+                <div class="banner-card rounded-2xl p-4">
+                    <div class="text-2xl mb-1.5">✈️</div>
+                    <p class="font-bold text-xs sm:text-sm">Traveling</p>
+                </div>
+                <div class="banner-card rounded-2xl p-4">
+                    <div class="text-2xl mb-1.5">📖</div>
+                    <p class="font-bold text-xs sm:text-sm">Baca Novel</p>
+                </div>
+                <div class="banner-card rounded-2xl p-4">
+                    <div class="text-2xl mb-1.5">📚</div>
+                    <p class="font-bold text-xs sm:text-sm">Baca Buku</p>
+                </div>
+                <div class="banner-card rounded-2xl p-4">
+                    <div class="text-2xl mb-1.5">🎧</div>
+                    <p class="font-bold text-xs sm:text-sm">Dengar Musik</p>
+                </div>
+                <div class="banner-card rounded-2xl p-4">
+                    <div class="text-2xl mb-1.5">🎬</div>
+                    <p class="font-bold text-xs sm:text-sm">Movie / Drama</p>
+                </div>
+                <div class="banner-card rounded-2xl p-4 border-2 border-strawberry">
+                    <div class="text-2xl mb-1.5">💖</div>
+                    <p class="font-bold text-xs sm:text-sm text-strawberry">Suka K-Pop</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIWAYAT PENDIDIKAN -->
+        <section id="pendidikan" class="banner-card rounded-3xl p-6 sm:p-8">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-strawberry mb-5">
+                ✦ Riwayat Pendidikan
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/25 p-4">
+                    <span class="text-[11px] font-extrabold uppercase bg-strawberry text-white px-2.5 py-0.5 rounded-full">Sekarang • Sem 5</span>
+                    <h3 class="font-bold text-base mt-2">Universitas Islam Negeri Mataram</h3>
+                    <p class="text-xs text-ink/75 mt-1">Kewirausahaan • Fakultas Ekonomi dan Bisnis Islam</p>
+                </div>
+
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/20 p-4">
+                    <span class="text-[11px] font-extrabold uppercase text-strawberry">MA</span>
+                    <h3 class="font-bold text-base mt-1">MA Hamzanwadi NWDI Pancor</h3>
+                    <p class="text-xs text-ink/75 mt-1">Madrasah Aliyah</p>
+                </div>
+
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/20 p-4">
+                    <span class="text-[11px] font-extrabold uppercase text-strawberry">MTs</span>
+                    <h3 class="font-bold text-base mt-1">MTs Mu'allimat NWDI Pancor</h3>
+                    <p class="text-xs text-ink/75 mt-1">Madrasah Tsanawiyah</p>
+                </div>
+
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/20 p-4">
+                    <span class="text-[11px] font-extrabold uppercase text-strawberry">SD</span>
+                    <h3 class="font-bold text-base mt-1">SD 2 Pancor</h3>
+                    <p class="text-xs text-ink/75 mt-1">Sekolah Dasar</p>
+                </div>
+
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/20 p-4">
+                    <span class="text-[11px] font-extrabold uppercase text-strawberry">TK</span>
+                    <h3 class="font-bold text-base mt-1">TK Hamzanwadi NWDI Pancor</h3>
+                    <p class="text-xs text-ink/75 mt-1">Taman Kanak-Kanak</p>
+                </div>
+
+                <div class="rounded-2xl bg-argyleLight border border-strawberry/20 p-4">
+                    <span class="text-[11px] font-extrabold uppercase text-strawberry">PAUD</span>
+                    <h3 class="font-bold text-base mt-1">PAUD Siti Khadijah</h3>
+                    <p class="text-xs text-ink/75 mt-1">Pendidikan Anak Usia Dini</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="kontak" class="argyle-banner rounded-3xl border-2 border-strawberry/25 p-6 sm:p-9 text-center">
+            <h2 class="font-display text-3xl sm:text-4xl font-bold slogan-title mb-2">
+                Yuk, Terhubung! ♥
+            </h2>
+            <p class="text-xs sm:text-sm text-ink/80 max-w-md mx-auto mb-6">
+                Hubungi aku lewat WhatsApp atau mampir ke Instagram dan TikTok untuk ngobrol soal kewirausahaan, jahit-menjahit, merchandise, buku, drama, atau K-Pop.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="https://wa.me/6281927838529" target="_blank" class="bg-strawberry hover:bg-strawberryDeep text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                    <i class="fab fa-whatsapp text-base"></i> 081927838529
+                </a>
+                <a href="https://instagram.com/aasfia_" target="_blank" class="bg-white hover:bg-argyleLight text-strawberry border-2 border-strawberry px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                    <i class="fab fa-instagram text-base"></i> @aasfia_
+                </a>
+                <a href="https://tiktok.com/@asaainhere" target="_blank" class="bg-white hover:bg-argyleLight text-ink border-2 border-strawberry/40 hover:border-strawberry px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition inline-flex items-center gap-2">
+                    <i class="fab fa-tiktok text-base"></i> @asaainhere
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-5xl mx-auto px-4 pb-8 pt-2 text-center text-xs font-bold text-strawberry/80">
+        Siti Tuhfatul Asfia (Asaa) • Sepit, 14 Maret 2006 • Lombok Timur, NTB ♥
+    </footer>
+
+</body>
+</html>
